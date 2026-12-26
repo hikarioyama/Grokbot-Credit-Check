@@ -6,7 +6,7 @@ A Grok Bot skill for running OSINT credit checks on people active on X—with st
 
 Using an Orchestrator + role-based subagent swarm, it cross-checks public claims against primary sources without stopping mid-investigation:
 
-- **X social graph & background** (interactions, circles, past projects, stealth collaborators)
+- **X, GitHub & LinkedIn background** (social graphs, career histories, past projects, stealth collaborators)
 - **Corporate registries & financial filings**
 - **Infrastructure & DNS reality** (shared IPs, marketing vs. docs vs. job postings)
 - **Pricing, terms/SLA & real user feedback**

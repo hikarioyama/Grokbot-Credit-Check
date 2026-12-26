@@ -19,7 +19,7 @@ A reusable OSINT due-diligence skill for verifying whether a startup, AI platfor
    - Every verifiable lead across public primary sources has been exhausted, and the only remaining unknowns require non-public records (paid registry extracts, shareholder ledgers, private contracts, or internal notes).
    - The user explicitly tells you to stop.
 3. **Strict OSINT & Evidence-First Discipline**:
-   - Use **public information only** (public websites, official corporate/government registries, DNS/WHOIS/ASN/TLS records, public APIs, job boards, legal pages, public X/GitHub/Hugging Face profiles). Never attempt logins, access private endpoints, or bypass technical controls.
+   - Use **public information only** (public websites, official corporate/government registries, DNS/WHOIS/ASN/TLS records, public APIs, job boards, legal pages, public X, GitHub, LinkedIn, and other developer/career profiles). Never attempt logins, access private endpoints, or bypass technical controls.
    - Attach **primary source URLs, dates, and exact quotes** to every material claim.
    - Separate **verified facts** from **inferences** and **unconfirmed items**. Avoid defamatory labels (*"scam"*, *"fraud"*, *"lie"*); instead, place contradictory primary sources side by side and let the discrepancy speak for itself.
 
@@ -66,13 +66,13 @@ A reusable OSINT due-diligence skill for verifying whether a startup, AI platfor
   - Negative net worth (insolvency), sudden surges in long-term debt, capital reductions used to offset accumulated losses, and absorption mergers of loss-making entities.
   - Verified VC funding rounds, disclosed investors, and actual headcount (engineering vs. non-engineering).
 
-### Agent 4 — X Social Graph, Key People & Stealth Operators
+### Agent 4 — X, GitHub & LinkedIn Graph, Key People & Stealth Operators
 - **Mission**: Map the human network around founders, executives, former team members, and behind-the-scenes engineers—prioritizing **who they interact with on X, and who they conspicuously do not**.
-- **Sources**: X (bios, historical posts, replies, quote-posts, event hashtags), GitHub, Hugging Face, career profiles, conference talks, news coverage of past ventures, and legacy support/incident forums.
+- **Sources**: X (bios, historical posts, replies, quote-posts, event hashtags), GitHub, LinkedIn, and other relevant public profiles, conference talks, news coverage of past ventures, and legacy support/incident forums.
 - **Required Checks**:
   - **VC, Angel & Community Circle Mapping**: Trace replies, quote-posts, co-hosted events, LP investments in VC funds, and industry-association sponsorships (e.g., whether featured "customer case studies" come from board members of an association the vendor sponsors).
   - **Alumni, Acquired Founders & Legacy Entity Tracing**: Track former CTOs, acquired-company founders who joined as executives/Chief of Staff, suspended handles, and past product controversies or spam/grey-hat tactics.
-  - **Stealth Operator Detection ("Zero Public Overlap")**: Identify engineers or solo LLCs that have **zero public interaction** with the executives on X, yet show up in DNS `CNAME` records, API `owned_by` fields, support widgets, or Hugging Face/GitHub model repos.
+  - **Stealth Operator Detection ("Zero Public Overlap")**: Identify engineers or solo LLCs that have **zero public interaction** with the executives on X, yet show up in DNS `CNAME` records, API `owned_by` fields, support widgets, LinkedIn histories, GitHub repos, or other public technical artifacts.
   - **Context Behind Bold Claims**: Pull the exact original thread behind boastful statements (*"we have plenty of capital"*, etc.) and check whether any verifiable figures were provided.
 
 ### Agent 5 — Pricing, Quality, Legal Terms/SLA & Real User Sentiment
