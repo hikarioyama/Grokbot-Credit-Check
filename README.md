@@ -1,13 +1,13 @@
 # Grokbot-Credit-Check
 
-A Grok Bot skill for running OSINT credit checks on people active on X—with Japanese startups and their founders as the main use case.
+A Grok Bot skill for running OSINT credit checks on people active on X—with startups and their founders as the main use case.
 
 ## What It Does
 
 Using an Orchestrator + role-based subagent swarm, it cross-checks public claims against primary sources without stopping mid-investigation:
 
 - **X social graph & background** (interactions, circles, past projects, stealth collaborators)
-- **Japanese corporate registries & financial filings** (statutory balance sheets, NTA registry, government portals)
+- **Corporate registries & financial filings**
 - **Infrastructure & DNS reality** (shared IPs, marketing vs. docs vs. job postings)
 - **Pricing, terms/SLA & real user feedback**
 
