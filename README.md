@@ -11,6 +11,8 @@ Using an Orchestrator + role-based subagent swarm, it cross-checks public claims
 - **Infrastructure & DNS reality** (shared IPs, marketing vs. docs vs. job postings)
 - **Pricing, terms/SLA & real user feedback**
 
+Every report leads at the top with a **`0–10` Credibility Score**, a decisive **one-line deal verdict** (*safe to transact* vs. *walk away*), and the primary-source rationale behind the score.
+
 ## Usage
 
 Import `SKILL.md` into Grok Bot (or Cursor) and run:

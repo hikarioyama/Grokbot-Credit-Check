@@ -33,7 +33,7 @@ A reusable OSINT due-diligence skill for verifying whether a startup, AI platfor
 3. **Anomaly Detection & Autonomous Phase 2 Dispatch**:
    - Before writing any summary, cross-check all 5 reports to build an **Anomaly & Black-Box List** (e.g., legacy service names, shared IPs with personal projects, stealth operators, missing transition announcements, unverified hardware/DC claims, financial contradictions).
    - **Immediately launch 2–3 Phase 2 Deep-Dive Subagents in parallel** (and Phase 3 if a major new entity emerges) without asking the user.
-4. **Final Synthesis & Self-Correction**: Once public leads reach their natural limit, reconcile all findings, explicitly correct any earlier misreadings, and deliver the final structured report.
+4. **Final Synthesis, Scoring & Self-Correction**: Once public leads reach their natural limit, reconcile all findings, explicitly correct any earlier misreadings, assign an evidence-backed **Credibility Score (`X / 10`) and One-Line Verdict**, and deliver the final structured report.
 
 ---
 
@@ -96,9 +96,16 @@ Upon receiving Phase 1 results, the Orchestrator automatically dispatches 2–3 
 
 ## Final Output Format
 
-Deliver one concise, high-signal final report structured into four sections:
+Deliver one concise, high-signal final report structured into four sections—**always leading at the very top with the credibility score, one-line deal verdict, and score rationale** (not a generic 3-line summary):
 
-1. **The Core Picture** (3 lines max summarizing what the organization actually is behind the marketing).
+1. **Credibility Score & One-Line Verdict (Top of Report)**:
+   - **Credibility Score**: **`X / 10`** (explicit numerical score out of 10 grounded strictly in verified primary-source alignment vs. contradictions).
+   - **One-Line Verdict**: A direct, decisive bottom-line call stating clearly whether the counterparty is safe to deal with or should be avoided—do not hedge:
+     - **`9–10 / 10` — Safe to Transact (No Material Issues)**: Public claims, infrastructure, filings, and user feedback align across primary sources.
+     - **`6–8 / 10` — Proceed with Caution (Safeguards Required)**: Legitimate operating business, but marketing inflation, SLA/addenda carve-outs, or unverified claims require specific contractual or technical protections.
+     - **`3–5 / 10` — High Risk (Hold Off / Do Not Commit Core Workloads)**: Material contradictions between public claims and primary records (e.g., undisclosed upstream dependency, financial distress, shared-IP anomalies, or stealth operators).
+     - **`0–2 / 10` — Walk Away / Do Not Transact**: Severe, pervasive primary-source contradictions (e.g., insolvency masked by inflated PR numbers, fabricated infrastructure claims, stripped legal protections, or systemic user harm).
+   - **Why This Score (Score Rationale)**: Concise bullet points stating the exact verified primary-source reasons (key strengths and decisive red flags/deductions) behind the `X / 10` score and verdict. Frame low verdicts strictly around factual counterparty and operational risk rather than defamatory labels.
 2. **Verified Gaps & Contradictions** (organized by Infrastructure / Financials / People & X Social Graph / Product & Terms — each backed by primary URL, date, and exact quote).
 3. **Unconfirmed / Boundary of Public Information** (clear separation of what could not be verified publicly).
-4. **Practical Takeaways** (risks for buyers/partners, or concrete competitive weak spots and genuine strengths to watch).
+4. **Practical Takeaways** (concrete contractual/technical safeguards if engaging, counterparty risks for buyers/partners, or competitive weak spots and genuine strengths to watch).
